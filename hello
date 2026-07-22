@@ -1,0 +1,7 @@
+echo "# Week-1-CS50x" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/nessaskillrud-eng/Week-1-CS50x.git
+git push -u origin main
